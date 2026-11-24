@@ -1,32 +1,26 @@
 {
-  "as_of": "2026-11-16",
+  "as_of": "2026-11-24",
   "mvp": {
-    "source": "DraftKings via Sports Illustrated, Nov 16",
-    "url": "https://www.si.com/betting/nfl-mvp-odds-joe-burrow-skyrockets-to-clear-cut-favorite-patrick-mahomes-trevor-lawrence-rise-after-week-10-2026",
+    "source": "DraftKings via Sports Illustrated, Nov 24",
+    "url": "https://www.si.com/betting/nfl-mvp-odds-brock-purdy-gains-more-ground-on-joe-burrow-after-bengals-loss-on-monday",
     "odds": [
       [
         "Joe Burrow",
         "CIN",
         "QB",
-        "+105"
-      ],
-      [
-        "Josh Allen",
-        "BUF",
-        "QB",
-        "+310"
+        "-110"
       ],
       [
         "Brock Purdy",
         "SF",
         "QB",
-        "+400"
+        "+120"
       ],
       [
-        "Trevor Lawrence",
-        "JAX",
+        "Josh Allen",
+        "BUF",
         "QB",
-        "+500"
+        "+850"
       ],
       [
         "Patrick Mahomes",
@@ -35,64 +29,40 @@
         "+1600"
       ],
       [
-        "Jordan Love",
-        "GB",
+        "Jahmyr Gibbs",
+        "DET",
+        "RB",
+        "+4000"
+      ],
+      [
+        "Trevor Lawrence",
+        "JAX",
         "QB",
-        "+2500"
+        "+4000"
       ],
       [
         "Caleb Williams",
         "CHI",
         "QB",
-        "+3000"
+        "+5000"
+      ],
+      [
+        "Jordan Love",
+        "GB",
+        "QB",
+        "+5500"
       ],
       [
         "Jared Goff",
         "DET",
         "QB",
-        "+5000"
-      ],
-      [
-        "Jahmyr Gibbs",
-        "DET",
-        "RB",
-        "+5000"
-      ],
-      [
-        "Jaxon Smith-Njigba",
-        "SEA",
-        "WR",
-        "+8000"
-      ],
-      [
-        "Matthew Stafford",
-        "LAR",
-        "QB",
-        "+10000"
-      ],
-      [
-        "Kirk Cousins",
-        "MIN",
-        "QB",
-        "+10000"
+        "+6000"
       ],
       [
         "Dak Prescott",
         "DAL",
         "QB",
-        "+10000"
-      ],
-      [
-        "C.J. Stroud",
-        "HOU",
-        "QB",
-        "+10000"
-      ],
-      [
-        "Bryce Young",
-        "CAR",
-        "QB",
-        "+10000"
+        "+7000"
       ]
     ]
   },
@@ -462,19 +432,17 @@
   },
   "kalshi": {
     "mvp": {
-      "source": "Kalshi MVP odds page, Nov 17",
+      "source": "Kalshi MVP odds page, Nov 23",
       "url": "https://kalshi.com/nfl/mvp-odds",
       "chance": {
-        "Joe Burrow": 33,
-        "Josh Allen": 25,
-        "Brock Purdy": 15,
-        "Trevor Lawrence": 13,
-        "Patrick Mahomes": 7,
-        "Jordan Love": 4,
-        "Caleb Williams": 3,
-        "Jahmyr Gibbs": 2,
+        "Brock Purdy": 43,
+        "Joe Burrow": 35,
+        "Josh Allen": 11,
+        "Patrick Mahomes": 8,
+        "Caleb Williams": 2,
         "Jaxon Smith-Njigba": 2,
-        "Kirk Cousins": 2
+        "Jordan Love": 2,
+        "Trevor Lawrence": 2
       }
     },
     "opoy": {
