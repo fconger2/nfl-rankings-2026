@@ -1,306 +1,327 @@
 {
-  "as_of": "2026-11-24",
+  "as_of": "2026-11-30",
   "mvp": {
-    "source": "DraftKings via Sports Illustrated, Nov 24",
-    "url": "https://www.si.com/betting/nfl-mvp-odds-brock-purdy-gains-more-ground-on-joe-burrow-after-bengals-loss-on-monday",
+    "source": "DraftKings via Sports Illustrated, Nov 30",
+    "url": "https://www.si.com/betting/nfl-mvp-odds-jahmyr-gibbs-skyrockets-into-fourth-joe-burrow-remains-favorite-after-brock-purdy-injury",
     "odds": [
       [
         "Joe Burrow",
         "CIN",
         "QB",
-        "-110"
+        "-165"
       ],
       [
         "Brock Purdy",
         "SF",
         "QB",
-        "+120"
+        "+275"
       ],
       [
         "Josh Allen",
         "BUF",
         "QB",
-        "+850"
-      ],
-      [
-        "Patrick Mahomes",
-        "KC",
-        "QB",
-        "+1600"
+        "+750"
       ],
       [
         "Jahmyr Gibbs",
         "DET",
         "RB",
-        "+4000"
+        "+1800"
       ],
       [
         "Trevor Lawrence",
         "JAX",
         "QB",
-        "+4000"
+        "+2000"
+      ],
+      [
+        "Patrick Mahomes",
+        "KC",
+        "QB",
+        "+2800"
       ],
       [
         "Caleb Williams",
         "CHI",
         "QB",
-        "+5000"
+        "+2800"
+      ],
+      [
+        "Jaxon Smith-Njigba",
+        "SEA",
+        "WR",
+        "+7500"
       ],
       [
         "Jordan Love",
         "GB",
         "QB",
-        "+5500"
+        "+10000"
+      ],
+      [
+        "Jayden Daniels",
+        "WSH",
+        "QB",
+        "+10000"
       ],
       [
         "Jared Goff",
         "DET",
         "QB",
-        "+6000"
-      ],
-      [
-        "Dak Prescott",
-        "DAL",
-        "QB",
-        "+7000"
+        "+10000"
       ]
     ]
   },
   "awards": {
     "opoy": {
       "name": "Offensive Player of the Year",
-      "source": "DraftKings via VegasInsider, Nov 15",
+      "source": "DraftKings via VegasInsider, Nov 29",
       "url": "https://www.vegasinsider.com/nfl/odds/player-of-the-year/",
       "odds": [
         [
           "Jahmyr Gibbs",
           "DET",
-          "+100"
+          "-265"
         ],
         [
           "Jaxon Smith-Njigba",
           "SEA",
-          "+125"
-        ],
-        [
-          "Kenneth Walker III",
-          "KC",
-          "+1400"
-        ],
-        [
-          "Ja'Marr Chase",
-          "CIN",
-          "+2000"
-        ],
-        [
-          "Bijan Robinson",
-          "ATL",
-          "+2500"
-        ],
-        [
-          "Christian McCaffrey",
-          "SF",
-          "+3000"
+          "+180"
         ],
         [
           "Josh Allen",
           "BUF",
-          "+3000"
+          "+5500"
         ],
         [
           "CeeDee Lamb",
           "DAL",
-          "+4000"
+          "+6000"
+        ],
+        [
+          "Bijan Robinson",
+          "ATL",
+          "+6000"
+        ],
+        [
+          "Joe Burrow",
+          "CIN",
+          "+6000"
         ],
         [
           "James Cook",
           "BUF",
-          "+5000"
-        ],
-        [
-          "Tee Higgins",
-          "CIN",
-          "+5500"
+          "+6000"
         ],
         [
           "Amon-Ra St. Brown",
           "DET",
-          "+5500"
+          "+6000"
+        ],
+        [
+          "Ja'Marr Chase",
+          "CIN",
+          "+6500"
+        ],
+        [
+          "Christian McCaffrey",
+          "SF",
+          "+7500"
+        ],
+        [
+          "Chuba Hubbard",
+          "CAR",
+          "+10000"
+        ],
+        [
+          "Caleb Williams",
+          "CHI",
+          "+10000"
+        ],
+        [
+          "Brock Purdy",
+          "SF",
+          "+10000"
         ]
       ]
     },
     "dpoy": {
       "name": "Defensive Player of the Year",
-      "source": "DraftKings via VegasInsider, Nov 15",
+      "source": "DraftKings via VegasInsider, Nov 29",
       "url": "https://www.vegasinsider.com/nfl/odds/player-of-the-year/",
       "odds": [
         [
-          "Will Anderson Jr.",
-          "HOU",
-          "+120"
+          "Jeffery Simmons",
+          "CHI",
+          "+170"
         ],
         [
-          "Dallas Turner",
-          "MIN",
-          "+350"
+          "Will Anderson Jr.",
+          "HOU",
+          "+170"
         ],
         [
           "Fred Warner",
           "SF",
-          "+750"
+          "+450"
         ],
         [
-          "Jeffery Simmons",
-          "CHI",
-          "+750"
-        ],
-        [
-          "T.J. Watt",
-          "PIT",
-          "+1500"
+          "Dallas Turner",
+          "MIN",
+          "+1400"
         ],
         [
           "Greg Rousseau",
           "BUF",
-          "+1500"
+          "+2200"
         ],
         [
-          "Chase Young",
-          "NO",
-          "+2500"
+          "David Bailey",
+          "NYJ",
+          "+3000"
         ],
         [
-          "Dexter Lawrence II",
+          "Boye Mafe",
           "CIN",
-          "+2500"
+          "+4000"
+        ],
+        [
+          "Abdul Carter",
+          "NYG",
+          "+5000"
         ],
         [
           "Andrew Van Ginkel",
           "MIN",
-          "+2500"
+          "+5000"
         ],
         [
-          "Devon Witherspoon",
-          "SEA",
-          "+4000"
+          "T.J. Watt",
+          "PIT",
+          "+5000"
+        ],
+        [
+          "Dexter Lawrence II",
+          "CIN",
+          "+5000"
+        ],
+        [
+          "Kyle Hamilton",
+          "BAL",
+          "+7000"
         ]
       ]
     },
     "oroy": {
       "name": "Offensive Rookie of the Year",
-      "source": "DraftKings via VegasInsider, Nov 16",
+      "source": "DraftKings via VegasInsider, Nov 30",
       "url": "https://www.vegasinsider.com/nfl/odds/rookie-of-the-year",
       "odds": [
         [
           "Fernando Mendoza",
           "LV",
-          "+230"
-        ],
-        [
-          "Jonah Coleman",
-          "DEN",
-          "+550"
-        ],
-        [
-          "KC Concepcion",
-          "CLE",
-          "+550"
+          "+150"
         ],
         [
           "Carnell Tate",
           "TEN",
-          "+750"
+          "+225"
         ],
         [
-          "Denzel Boston",
+          "Jonah Coleman",
+          "DEN",
+          "+425"
+        ],
+        [
+          "KC Concepcion",
           "CLE",
-          "+850"
+          "+1000"
         ],
         [
           "Emmett Johnson",
           "KC",
-          "+1100"
+          "+1000"
+        ],
+        [
+          "Denzel Boston",
+          "CLE",
+          "+2500"
+        ],
+        [
+          "Malachi Fields",
+          "NYG",
+          "+3000"
         ],
         [
           "Jordyn Tyson",
           "NO",
-          "+1800"
-        ],
-        [
-          "Carson Beck",
-          "ARI",
-          "+2500"
-        ],
-        [
-          "Antonio Williams",
-          "WSH",
-          "+2500"
+          "+6000"
         ],
         [
           "Caleb Douglas",
           "MIA",
-          "+2500"
-        ],
-        [
-          "Jadarian Price",
-          "SEA",
-          "+3500"
+          "+7500"
         ],
         [
           "Makai Lemon",
           "PHI",
-          "+3500"
+          "+7500"
+        ],
+        [
+          "Jadarian Price",
+          "SEA",
+          "+7500"
+        ],
+        [
+          "Kaelon Black",
+          "SF",
+          "+10000"
         ]
       ]
     },
     "droy": {
       "name": "Defensive Rookie of the Year",
-      "source": "DraftKings via VegasInsider, Nov 16",
+      "source": "DraftKings via VegasInsider, Nov 30",
       "url": "https://www.vegasinsider.com/nfl/odds/rookie-of-the-year",
       "odds": [
         [
-          "Arvell Reese",
-          "NYG",
-          "-145"
-        ],
-        [
           "David Bailey",
           "NYJ",
-          "+320"
+          "-250"
         ],
         [
-          "Sonny Styles",
-          "WSH",
-          "+950"
-        ],
-        [
-          "Gabe Jacas",
-          "NE",
-          "+1200"
+          "Arvell Reese",
+          "NYG",
+          "+280"
         ],
         [
           "Jacob Rodriguez",
           "MIA",
-          "+1800"
+          "+2200"
         ],
         [
-          "Caleb Downs",
-          "DAL",
+          "Sonny Styles",
+          "WSH",
+          "+2200"
+        ],
+        [
+          "Dillon Thieneman",
+          "CHI",
           "+3000"
         ],
         [
-          "Rueben Bain Jr.",
-          "TB",
-          "+3500"
-        ],
-        [
-          "Chris Johnson",
-          "MIA",
-          "+3500"
+          "Derrick Moore",
+          "DET",
+          "+3000"
         ],
         [
           "Josiah Trotter",
           "TB",
+          "+3500"
+        ],
+        [
+          "Gabe Jacas",
+          "NE",
           "+3500"
         ],
         [
@@ -309,66 +330,86 @@
           "+3500"
         ],
         [
-          "Derrick Moore",
-          "DET",
-          "+4000"
+          "Caleb Downs",
+          "DAL",
+          "+5000"
         ],
         [
-          "Akheem Mesidor",
-          "LAC",
+          "Chris Johnson",
+          "MIA",
           "+5000"
+        ],
+        [
+          "Anthony Hill Jr.",
+          "TEN",
+          "+5500"
         ]
       ]
     },
     "cpoy": {
       "name": "Comeback Player of the Year",
-      "source": "DraftKings via VegasInsider, Nov 3",
+      "source": "DraftKings via VegasInsider, Dec 1",
       "url": "https://www.vegasinsider.com/nfl/odds/comeback-player-of-the-year/",
       "odds": [
         [
           "Patrick Mahomes",
           "KC",
-          "-150"
-        ],
-        [
-          "Malik Nabers",
-          "NYG",
-          "+380"
-        ],
-        [
-          "Travis Hunter",
-          "JAX",
-          "+1000"
-        ],
-        [
-          "George Kittle",
-          "SF",
-          "+1200"
-        ],
-        [
-          "Fred Warner",
-          "SF",
-          "+1200"
+          "-340"
         ],
         [
           "Tank Dell",
           "HOU",
+          "+650"
+        ],
+        [
+          "Fred Warner",
+          "SF",
+          "+800"
+        ],
+        [
+          "J.J. McCarthy",
+          "NYG",
           "+1500"
         ],
         [
           "Jayden Daniels",
           "WSH",
-          "+1500"
+          "+1800"
         ],
         [
-          "J.J. McCarthy",
-          "NYG",
-          "+2200"
-        ],
-        [
-          "Deshaun Watson",
-          "CLE",
+          "George Kittle",
+          "SF",
           "+2500"
+        ],
+        [
+          "Kirk Cousins",
+          "MIN",
+          "+2500"
+        ],
+        [
+          "Malik Nabers",
+          "NYG",
+          "+3000"
+        ],
+        [
+          "Travis Hunter",
+          "JAX",
+          "+4000"
+        ],
+        [
+          "Joe Burrow",
+          "CIN",
+          "+4000"
+        ],
+        [
+          "Aaron Donald",
+          "LAR",
+          "+8000"
+        ],
+        [
+          "Micah Parsons",
+          "GB",
+          "+10000"
         ]
       ]
     },
@@ -432,73 +473,73 @@
   },
   "kalshi": {
     "mvp": {
-      "source": "Kalshi MVP odds page, Nov 23",
-      "url": "https://kalshi.com/nfl/mvp-odds",
+      "source": "Kalshi MVP market pages, Dec 1",
+      "url": "https://kalshi.com/markets/kxnflmvp/event/kxnflmvp-27",
       "chance": {
-        "Brock Purdy": 43,
-        "Joe Burrow": 35,
-        "Josh Allen": 11,
-        "Patrick Mahomes": 8,
-        "Caleb Williams": 2,
-        "Jaxon Smith-Njigba": 2,
-        "Jordan Love": 2,
-        "Trevor Lawrence": 2
+        "Joe Burrow": 49,
+        "Brock Purdy": 24,
+        "Josh Allen": 10,
+        "Jahmyr Gibbs": 8,
+        "Trevor Lawrence": 4,
+        "Caleb Williams": 3,
+        "Jaxon Smith-Njigba": 3,
+        "Patrick Mahomes": 3
       }
     },
     "opoy": {
-      "source": "Kalshi market page, Nov 10",
-      "url": "https://kalshi.com/markets/kx/test/kxnflopoty-27",
+      "source": "Kalshi market page, Dec 1",
+      "url": "https://kalshi.com/markets/kxnflopoty/event/kxnflopoty-27",
       "chance": {
-        "Jahmyr Gibbs": 33,
-        "Jaxon Smith-Njigba": 28,
-        "Kenneth Walker III": 18
+        "Jahmyr Gibbs": 71,
+        "Jaxon Smith-Njigba": 27,
+        "Christian McCaffrey": 2
       }
     },
     "dpoy": {
-      "source": "Kalshi market page, Nov 10",
-      "url": "https://kalshi.com/markets/KXNFLDPOTY/x/KXNFLDPOTY-27",
+      "source": "Kalshi market page, Dec 1",
+      "url": "https://kalshi.com/markets/kxnfldpoty/event/kxnfldpoty-27",
       "chance": {
-        "Will Anderson Jr.": 34,
-        "Fred Warner": 21,
-        "Jeffery Simmons": 9
+        "Will Anderson Jr.": 49,
+        "Jeffery Simmons": 26,
+        "Fred Warner": 19
       },
       "teams": {
         "Jeffery Simmons": "CHI"
       }
     },
     "oroy": {
-      "source": "Kalshi market page, Oct 28",
+      "source": "Kalshi market page, Dec 1",
       "url": "https://kalshi.com/markets/kxnfloroty/ap-pro-football-offensive-rookie-of-the-year/kxnfloroty-27",
       "chance": {
-        "Carnell Tate": 22,
-        "Denzel Boston": 13,
-        "KC Concepcion": 12
+        "Fernando Mendoza": 39,
+        "Carnell Tate": 27,
+        "Jonah Coleman": 22
       }
     },
     "droy": {
-      "source": "Kalshi market page, Nov 3",
-      "url": "https://kalshi.com/markets/kxnfldroty/ap-pro-football-defensive-rookie-of-the-year/kxnfldroty-27",
+      "source": "Kalshi market page, Dec 1",
+      "url": "https://kalshi.com/markets/kxnfldroty/event/kxnfldroty-27",
       "chance": {
-        "Arvell Reese": 29,
-        "David Bailey": 20,
-        "Jacob Rodriguez": 14
+        "David Bailey": 77,
+        "Arvell Reese": 19,
+        "Jacob Rodriguez": 3
       }
     },
     "cpoy": {
-      "source": "Kalshi market page, Nov 3",
-      "url": "https://kalshi.com/markets/KXNFLCPOTY/x/KXNFLCPOTY-27",
+      "source": "Kalshi football awards page, Dec 1 (CryptoStruct page not found)",
+      "url": "https://kalshi.com/category/sports/football/all/awards",
       "chance": {
-        "Patrick Mahomes": 50,
-        "Malik Nabers": 18,
-        "Fred Warner": 8
+        "Patrick Mahomes": 75,
+        "Tank Dell": 14
       }
     },
     "coy": {
-      "source": "Kalshi market page, Oct 28",
-      "url": "https://kalshi.com/markets/kx/test/kxnflcoty-27",
+      "source": "Kalshi market page, Dec 1",
+      "url": "https://kalshi.com/markets/kxnflcoty/ap-pro-football-coach-of-the-year/kxnflcoty-27",
       "chance": {
-        "John Harbaugh": 23,
-        "Todd Monken": 22
+        "Kyle Shanahan": 52,
+        "John Harbaugh": 31,
+        "Todd Monken": 10
       }
     }
   }
