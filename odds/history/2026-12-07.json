@@ -433,21 +433,17 @@
   },
   "kalshi": {
     "mvp": {
-      "source": "Kalshi NFL MVP odds page, Dec 6",
+      "source": "Kalshi NFL MVP odds page, Dec 15",
       "url": "https://kalshi.com/nfl/mvp-odds",
       "chance": {
-        "Brock Purdy": 67,
-        "Joe Burrow": 17,
-        "Josh Allen": 4,
-        "Patrick Mahomes": 4,
-        "Caleb Williams": 3,
-        "Jahmyr Gibbs": 3,
-        "Jaxon Smith-Njigba": 3,
-        "C.J. Stroud": 2
+        "Brock Purdy": 75,
+        "Joe Burrow": 10,
+        "Josh Allen": 6,
+        "Jaxon Smith-Njigba": 5,
+        "Caleb Williams": 2,
+        "Jahmyr Gibbs": 2
       },
-      "teams": {
-        "C.J. Stroud": "HOU"
-      }
+      "teams": {}
     },
     "opoy": {
       "source": "Kalshi prices via predictionmarketspicks.com, Dec 8",
