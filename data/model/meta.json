@@ -1,92 +1,92 @@
 {
  "season": 2026,
- "through_week": 14,
- "odds_as_of": "2026-12-07",
+ "through_week": 15,
+ "odds_as_of": "2026-12-20",
  "qb": {
   "weights": {
-   "adj_epa": 0.1927,
-   "cpoe": 0.1424,
-   "success": 0.2099,
-   "sack_rate": 0.2014,
-   "to_rate": 0.0193,
-   "rush_epa_g": 0.0438,
-   "off_epa": 0.1905
+   "adj_epa": 0.2018,
+   "cpoe": 0.1106,
+   "success": 0.1968,
+   "sack_rate": 0.2102,
+   "to_rate": 0.0202,
+   "rush_epa_g": 0.055,
+   "off_epa": 0.2055
   },
   "reliability": {
-   "adj_epa": 0.3945336015542787,
-   "cpoe": 0.36940397472847175,
-   "success": 0.5445507785296205,
-   "sack_rate": 0.522587976914422,
+   "adj_epa": 0.4256516100560892,
+   "cpoe": 0.27399249430770595,
+   "success": 0.4876776178723629,
+   "sack_rate": 0.5209473002826354,
    "to_rate": 0.0,
-   "rush_epa_g": 0.11366743913324905,
-   "off_epa": 0.4943749161203828
+   "rush_epa_g": 0.13623605049734705,
+   "off_epa": 0.5093147592132076
   },
-  "reliability_n": 40,
+  "reliability_n": 43,
   "min_snap_share": 0.66,
-  "n": 26
+  "n": 25
  },
  "rb": {
   "weights": {
-   "adj_rush_epa": 0.233,
-   "rush_success": 0.0233,
-   "ryoe_att": 0.1013,
-   "explosive_rate": 0.2166,
-   "rec_epa_g": 0.1258,
+   "adj_rush_epa": 0.2152,
+   "rush_success": 0.0362,
+   "ryoe_att": 0.0837,
+   "explosive_rate": 0.1964,
+   "rec_epa_g": 0.1686,
    "touches_g": 0.3
   },
   "reliability": {
-   "adj_rush_epa": 0.25969334797991833,
-   "rush_success": 0.040269678637611,
-   "ryoe_att": 0.21749637594071797,
-   "explosive_rate": 0.4647931151624184,
-   "rec_epa_g": 0.2699176565509731,
-   "touches_g": 0.7900631375528339
+   "adj_rush_epa": 0.23735368064472617,
+   "rush_success": 0.08403570477957464,
+   "ryoe_att": 0.19442021723340855,
+   "explosive_rate": 0.45618217213627416,
+   "rec_epa_g": 0.3916268789418477,
+   "touches_g": 0.83025308064505
   },
-  "reliability_n": 64,
+  "reliability_n": 67,
   "min": 50,
-  "n": 64
+  "n": 66
  },
  "wr": {
   "weights": {
-   "adj_epa_tgt": 0.2031,
-   "yds_team_att": 0.2777,
-   "tgt_share": 0.1537,
-   "air_share": 0.1463,
-   "croe": 0.0734,
-   "yacoe": 0.0468,
-   "tgt_success": 0.0991
+   "adj_epa_tgt": 0.2005,
+   "yds_team_att": 0.2841,
+   "tgt_share": 0.1542,
+   "air_share": 0.1458,
+   "croe": 0.0695,
+   "yacoe": 0.0384,
+   "tgt_success": 0.1075
   },
   "reliability": {
-   "adj_epa_tgt": 0.062224198751351434,
-   "yds_team_att": 0.6837349464834348,
-   "tgt_share": 0.7996041219728699,
-   "air_share": 0.7612667161014729,
-   "croe": 0.18063523625295744,
-   "yacoe": 0.11521246724153456,
-   "tgt_success": 0.243944093933452
+   "adj_epa_tgt": 0.11446521735447313,
+   "yds_team_att": 0.7086114352100891,
+   "tgt_share": 0.7937632046540353,
+   "air_share": 0.7508986200423132,
+   "croe": 0.1732366712872994,
+   "yacoe": 0.09578163035824004,
+   "tgt_success": 0.2682131721239644
   },
-  "reliability_n": 97,
+  "reliability_n": 100,
   "min": 30,
-  "n": 93
+  "n": 98
  },
  "def": {
   "weights": {
-   "adj_epa_allowed": 0.2721,
-   "success_allowed": 0.1519,
-   "pass_epa_allowed": 0.1811,
-   "rush_epa_allowed": 0.0272,
-   "pressure_rate": 0.2856,
-   "takeaway_rate": 0.0272,
-   "explosive_allowed": 0.0549
+   "adj_epa_allowed": 0.2868,
+   "success_allowed": 0.1564,
+   "pass_epa_allowed": 0.1654,
+   "rush_epa_allowed": 0.0287,
+   "pressure_rate": 0.2654,
+   "takeaway_rate": 0.0287,
+   "explosive_allowed": 0.0686
   },
   "reliability": {
-   "adj_epa_allowed": 0.39624778830319224,
-   "success_allowed": 0.27909821644697835,
-   "pass_epa_allowed": 0.3326860001771291,
+   "adj_epa_allowed": 0.415973578638244,
+   "success_allowed": 0.27262460966928204,
+   "pass_epa_allowed": 0.28844250965983853,
    "rush_epa_allowed": 0.0,
-   "pressure_rate": 0.5247981220027101,
+   "pressure_rate": 0.4627891468722539,
    "takeaway_rate": 0.0,
-   "explosive_allowed": 0.10080353465928664
+   "explosive_allowed": 0.1195614509541275
   },
   "reliability_n": 32,
   "n": 32

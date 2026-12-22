@@ -1,74 +1,80 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-20",
   "mvp": {
-    "source": "DraftKings via Sports Illustrated, Dec 7",
-    "url": "https://www.si.com/betting/nfl-mvp-odds-brock-purdy-surges-into-top-spot-patrick-mahomes-rising-both-joe-burrow-and-josh-allen-fall-2026",
+    "source": "DraftKings via Sports Illustrated, Dec 20",
+    "url": "https://www.si.com/betting/2026-nfl-mvp-odds-josh-allen-makes-push-after-win-vs-bears-brock-purdy-remains-odds-on-favorite",
     "odds": [
       [
         "Brock Purdy",
         "SF",
         "QB",
-        "-210"
+        "-600"
       ],
       [
         "Joe Burrow",
         "CIN",
         "QB",
-        "+200"
+        "+750"
       ],
       [
         "Josh Allen",
         "BUF",
         "QB",
-        "+1500"
+        "+1100"
       ],
       [
-        "Jahmyr Gibbs",
-        "DET",
-        "RB",
-        "+2200"
-      ],
-      [
-        "Patrick Mahomes",
-        "KC",
-        "QB",
+        "Jaxon Smith-Njigba",
+        "SEA",
+        "WR",
         "+2500"
       ],
       [
         "Caleb Williams",
         "CHI",
         "QB",
-        "+3500"
-      ],
-      [
-        "Trevor Lawrence",
-        "JAX",
-        "QB",
         "+4500"
       ],
       [
-        "Jaxon Smith-Njigba",
-        "SEA",
-        "WR",
-        "+8000"
+        "Patrick Mahomes",
+        "KC",
+        "QB",
+        "+10000"
+      ],
+      [
+        "Jahmyr Gibbs",
+        "DET",
+        "RB",
+        "+10000"
       ],
       [
         "Jared Goff",
         "DET",
         "QB",
-        "+10000"
+        "+15000"
       ],
       [
-        "Dak Prescott",
-        "DAL",
+        "Trevor Lawrence",
+        "JAX",
         "QB",
-        "+15000"
+        "+25000"
       ],
       [
         "Jordan Love",
         "GB",
         "QB",
-        "+18000"
+        "+30000"
+      ],
+      [
+        "Bryce Young",
+        "CAR",
+        "QB",
+        "+40000"
+      ],
+      [
+        "Kirk Cousins",
+        "MIN",
+        "QB",
+        "+50000"
       ]
     ]
   },
@@ -199,109 +205,79 @@
     },
     "oroy": {
       "name": "Offensive Rookie of the Year",
-      "source": "DraftKings via VegasInsider, Dec 7",
+      "source": "DraftKings via VegasInsider, Dec 21",
       "url": "https://www.vegasinsider.com/nfl/odds/rookie-of-the-year/",
       "odds": [
         [
           "Carnell Tate",
           "TEN",
-          "-130"
+          "-295"
         ],
         [
           "Fernando Mendoza",
           "LV",
-          "+190"
+          "+250"
         ],
         [
           "Jonah Coleman",
           "DEN",
-          "+700"
+          "+1000"
         ],
         [
           "KC Concepcion",
           "CLE",
-          "+1200"
-        ],
-        [
-          "Emmett Johnson",
-          "KC",
-          "+3000"
+          "+2000"
         ],
         [
           "Denzel Boston",
           "CLE",
-          "+3500"
+          "+10000"
         ],
         [
-          "Malachi Fields",
-          "NYG",
-          "+6000"
-        ],
-        [
-          "Caleb Douglas",
-          "MIA",
-          "+8000"
+          "Kaelon Black",
+          "SF",
+          "+15000"
         ],
         [
           "Jordyn Tyson",
           "NO",
-          "+8000"
+          "+25000"
+        ],
+        [
+          "Emmett Johnson",
+          "KC",
+          "+25000"
         ]
       ]
     },
     "droy": {
       "name": "Defensive Rookie of the Year",
-      "source": "DraftKings via VegasInsider, Dec 7",
+      "source": "DraftKings via VegasInsider, Dec 21",
       "url": "https://www.vegasinsider.com/nfl/odds/rookie-of-the-year/",
       "odds": [
         [
           "David Bailey",
           "NYJ",
-          "-750"
-        ],
-        [
-          "Arvell Reese",
-          "NYG",
-          "+600"
-        ],
-        [
-          "Jacob Rodriguez",
-          "MIA",
-          "+3500"
+          "-1400"
         ],
         [
           "Sonny Styles",
           "WSH",
-          "+4000"
+          "+1300"
         ],
         [
-          "Derrick Moore",
-          "DET",
-          "+4000"
+          "Arvell Reese",
+          "NYG",
+          "+1300"
+        ],
+        [
+          "Jacob Rodriguez",
+          "MIA",
+          "+5000"
         ],
         [
           "Dillon Thieneman",
           "CHI",
-          "+5000"
-        ],
-        [
-          "Gabe Jacas",
-          "NE",
-          "+5000"
-        ],
-        [
-          "Josiah Trotter",
-          "TB",
-          "+5500"
-        ],
-        [
-          "Mansoor Delane",
-          "KC",
-          "+6000"
-        ],
-        [
-          "Anthony Hill Jr.",
-          "TEN",
           "+7500"
         ]
       ]
@@ -433,15 +409,14 @@
   },
   "kalshi": {
     "mvp": {
-      "source": "Kalshi NFL MVP odds page, Dec 15",
+      "source": "Kalshi NFL MVP odds page, Dec 20",
       "url": "https://kalshi.com/nfl/mvp-odds",
       "chance": {
-        "Brock Purdy": 75,
-        "Joe Burrow": 10,
-        "Josh Allen": 6,
+        "Brock Purdy": 79,
+        "Joe Burrow": 9,
+        "Josh Allen": 7,
         "Jaxon Smith-Njigba": 5,
-        "Caleb Williams": 2,
-        "Jahmyr Gibbs": 2
+        "Caleb Williams": 2
       },
       "teams": {}
     },
@@ -457,16 +432,19 @@
       }
     },
     "dpoy": {
-      "source": "Kalshi prices via predictionmarketspicks.com, Dec 8",
-      "url": "https://predictionmarketspicks.com/nfl/mvp",
+      "source": "Kalshi KXNFLDPOTY-27 prices via Frenzy Capital, Dec 22",
+      "url": "https://www.frenzycap.com/predictions/event/kalshi/KXNFLDPOTY-27",
       "chance": {
-        "Will Anderson Jr.": 48,
-        "Jeffery Simmons": 22,
-        "Fred Warner": 7,
-        "David Bailey": 5,
-        "Greg Rousseau": 4,
-        "T.J. Watt": 3,
+        "Fred Warner": 57,
+        "Denzel Ward": 14,
+        "Jeffery Simmons": 14,
+        "T.J. Watt": 6,
+        "Will Anderson Jr.": 2,
+        "David Bailey": 2,
         "Boye Mafe": 2
+      },
+      "teams": {
+        "Denzel Ward": "CLE"
       }
     },
     "oroy": {
