@@ -1,148 +1,92 @@
 {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-28",
   "mvp": {
-    "source": "DraftKings via Sports Illustrated, Dec 20",
-    "url": "https://www.si.com/betting/2026-nfl-mvp-odds-josh-allen-makes-push-after-win-vs-bears-brock-purdy-remains-odds-on-favorite",
+    "source": "DraftKings via Covers, Dec 28",
+    "url": "https://www.covers.com/industry/allen-closing-in-on-purdy-in-nfl-mvp-odds-smith-njigba-hanging-around-dec-28-2026",
     "odds": [
       [
         "Brock Purdy",
         "SF",
         "QB",
-        "-600"
-      ],
-      [
-        "Joe Burrow",
-        "CIN",
-        "QB",
-        "+750"
+        "-235"
       ],
       [
         "Josh Allen",
         "BUF",
         "QB",
-        "+1100"
+        "+225"
       ],
       [
         "Jaxon Smith-Njigba",
         "SEA",
         "WR",
-        "+2500"
-      ],
-      [
-        "Caleb Williams",
-        "CHI",
-        "QB",
-        "+4500"
-      ],
-      [
-        "Patrick Mahomes",
-        "KC",
-        "QB",
-        "+10000"
+        "+1000"
       ],
       [
         "Jahmyr Gibbs",
         "DET",
         "RB",
-        "+10000"
+        "+2500"
       ],
       [
-        "Jared Goff",
-        "DET",
+        "Joe Burrow",
+        "CIN",
         "QB",
-        "+15000"
+        "+4000"
       ],
       [
-        "Trevor Lawrence",
-        "JAX",
+        "Caleb Williams",
+        "CHI",
         "QB",
-        "+25000"
-      ],
-      [
-        "Jordan Love",
-        "GB",
-        "QB",
-        "+30000"
-      ],
-      [
-        "Bryce Young",
-        "CAR",
-        "QB",
-        "+40000"
-      ],
-      [
-        "Kirk Cousins",
-        "MIN",
-        "QB",
-        "+50000"
+        "+7500"
       ]
     ]
   },
   "awards": {
     "opoy": {
       "name": "Offensive Player of the Year",
-      "source": "DraftKings via VegasInsider, Dec 7",
+      "source": "DraftKings via VegasInsider, Dec 28",
       "url": "https://www.vegasinsider.com/nfl/odds/player-of-the-year/",
       "odds": [
         [
-          "Jahmyr Gibbs",
-          "DET",
-          "-300"
-        ],
-        [
           "Jaxon Smith-Njigba",
           "SEA",
-          "+215"
+          "-120"
         ],
         [
-          "James Cook",
-          "BUF",
-          "+7500"
+          "Jahmyr Gibbs",
+          "DET",
+          "+100"
         ],
         [
-          "CeeDee Lamb",
-          "DAL",
-          "+7500"
-        ],
-        [
-          "Ja'Marr Chase",
-          "CIN",
-          "+7500"
-        ],
-        [
-          "Josh Allen",
-          "BUF",
-          "+7500"
-        ],
-        [
-          "Christian McCaffrey",
-          "SF",
-          "+8000"
+          "Kenneth Walker III",
+          "KC",
+          "+15000"
         ],
         [
           "Brock Purdy",
           "SF",
-          "+8000"
+          "+15000"
         ],
         [
-          "Bijan Robinson",
-          "ATL",
-          "+10000"
+          "Josh Allen",
+          "BUF",
+          "+15000"
         ],
         [
-          "Caleb Williams",
-          "CHI",
-          "+10000"
+          "Chuba Hubbard",
+          "CAR",
+          "+15000"
         ],
         [
-          "Joe Burrow",
+          "Ja'Marr Chase",
           "CIN",
-          "+10000"
+          "+30000"
         ],
         [
-          "Amon-Ra St. Brown",
-          "DET",
-          "+10000"
+          "Justin Jefferson",
+          "CLE",
+          "+50000"
         ]
       ]
     },
@@ -409,85 +353,68 @@
   },
   "kalshi": {
     "mvp": {
-      "source": "Kalshi NFL MVP odds page, Dec 20",
-      "url": "https://kalshi.com/nfl/mvp-odds",
+      "source": "Kalshi KXNFLMVP-27 market page, Dec 29",
+      "url": "https://kalshi.com/markets/kxnflmvp/ap-pro-football-regular-season-mvp/kxnflmvp-27",
       "chance": {
-        "Brock Purdy": 79,
-        "Joe Burrow": 9,
-        "Josh Allen": 7,
-        "Jaxon Smith-Njigba": 5,
-        "Caleb Williams": 2
+        "Brock Purdy": 67,
+        "Josh Allen": 23,
+        "Jaxon Smith-Njigba": 9
       },
       "teams": {}
     },
     "opoy": {
-      "source": "Kalshi prices via predictionmarketspicks.com, Dec 8",
-      "url": "https://predictionmarketspicks.com/nfl/mvp",
+      "source": "Kalshi football awards page, Dec 28",
+      "url": "https://kalshi.com/category/sports/football/all/awards",
       "chance": {
-        "Jahmyr Gibbs": 69,
-        "Jaxon Smith-Njigba": 30,
-        "CeeDee Lamb": 2,
-        "Christian McCaffrey": 2,
-        "Ja'Marr Chase": 2
-      }
+        "Jaxon Smith-Njigba": 54,
+        "Jahmyr Gibbs": 48
+      },
+      "teams": {}
     },
     "dpoy": {
-      "source": "Kalshi KXNFLDPOTY-27 prices via Frenzy Capital, Dec 22",
-      "url": "https://www.frenzycap.com/predictions/event/kalshi/KXNFLDPOTY-27",
+      "source": "Kalshi football awards page, Dec 28",
+      "url": "https://kalshi.com/category/sports/football/all/awards",
       "chance": {
-        "Fred Warner": 57,
-        "Denzel Ward": 14,
-        "Jeffery Simmons": 14,
-        "T.J. Watt": 6,
-        "Will Anderson Jr.": 2,
-        "David Bailey": 2,
-        "Boye Mafe": 2
+        "Fred Warner": 46,
+        "Jeffery Simmons": 37
       },
-      "teams": {
-        "Denzel Ward": "CLE"
-      }
+      "teams": {}
     },
     "oroy": {
-      "source": "Kalshi prices via predictionmarketspicks.com, Dec 8",
-      "url": "https://predictionmarketspicks.com/nfl/mvp",
+      "source": "Kalshi football awards page, Dec 28",
+      "url": "https://kalshi.com/category/sports/football/all/awards",
       "chance": {
-        "Carnell Tate": 58,
-        "Fernando Mendoza": 31,
-        "Jonah Coleman": 7,
-        "KC Concepcion": 5,
-        "Emmett Johnson": 2
-      }
+        "Carnell Tate": 78,
+        "Fernando Mendoza": 19
+      },
+      "teams": {}
     },
     "droy": {
-      "source": "Kalshi prices via predictionmarketspicks.com, Dec 8",
-      "url": "https://predictionmarketspicks.com/nfl/mvp",
+      "source": "Kalshi football awards page, Dec 28",
+      "url": "https://kalshi.com/category/sports/football/all/awards",
       "chance": {
-        "David Bailey": 87,
-        "Arvell Reese": 13,
-        "Jacob Rodriguez": 2
-      }
+        "David Bailey": 84,
+        "Sonny Styles": 14
+      },
+      "teams": {}
     },
     "cpoy": {
-      "source": "Kalshi prices via predictionmarketspicks.com, Dec 8",
-      "url": "https://predictionmarketspicks.com/nfl/mvp",
+      "source": "Kalshi football awards page, Dec 28",
+      "url": "https://kalshi.com/category/sports/football/all/awards",
       "chance": {
-        "Patrick Mahomes": 79,
-        "Fred Warner": 8,
-        "Tank Dell": 6,
-        "Kirk Cousins": 4,
-        "George Kittle": 2,
-        "J.J. McCarthy": 2,
-        "Micah Parsons": 2
-      }
+        "Patrick Mahomes": 69,
+        "George Kittle": 32
+      },
+      "teams": {}
     },
     "coy": {
-      "source": "Kalshi market page, Dec 1",
-      "url": "https://kalshi.com/markets/kxnflcoty/ap-pro-football-coach-of-the-year/kxnflcoty-27",
+      "source": "Kalshi football awards page, Dec 28",
+      "url": "https://kalshi.com/category/sports/football/all/awards",
       "chance": {
-        "Kyle Shanahan": 52,
-        "John Harbaugh": 31,
-        "Todd Monken": 10
-      }
+        "Kyle Shanahan": 64,
+        "John Harbaugh": 16
+      },
+      "teams": {}
     }
   }
 }
